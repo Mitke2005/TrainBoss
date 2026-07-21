@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\assets\\script\\boss_movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\boss_movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|d:\\code\\deeplearning\\doandl\\doandl\\assets\\script\\randomplayermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\randomplayermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\assets\\script\\enemy_health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy_health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\assets\\script\\player health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\assets\\script\\enemy_combat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07998C-ED79-7E58-4A5E-4009C7BD03A1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy_combat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enemy_Combat.cs",
+              "DocumentMoniker": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Enemy_Combat.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy_Combat.cs",
+              "ToolTip": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Enemy_Combat.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy_Combat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T08:47:56.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RandomPlayerMovement.cs",
+              "DocumentMoniker": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\RandomPlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\RandomPlayerMovement.cs",
+              "ToolTip": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\RandomPlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\RandomPlayerMovement.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:02:16.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Boss_Movement.cs",
+              "DocumentMoniker": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Boss_Movement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Boss_Movement.cs",
+              "ToolTip": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Boss_Movement.cs",
+              "RelativeToolTip": "Assets\\Script\\Boss_Movement.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T09:15:05.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerMovement.cs",
+              "ToolTip": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerMovement.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAYwIsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T23:32:55.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Player Health.cs",
+              "DocumentMoniker": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Player Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player Health.cs",
+              "ToolTip": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Player Health.cs",
+              "RelativeToolTip": "Assets\\Script\\Player Health.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAYwG8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:54:41.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enemy_Health.cs",
+              "DocumentMoniker": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Enemy_Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy_Health.cs",
+              "ToolTip": "D:\\Code\\DeepLearning\\DOANDL\\DOANDL\\Assets\\Script\\Enemy_Health.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy_Health.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:41:21.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

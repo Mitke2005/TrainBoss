@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 2e03b7b745f4ab74abd154a14e91dc14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5999019389262265525
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_0
+  - first:
+      213: 4248221307135237861
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_1
+  - first:
+      213: 1328413471468952026
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_2
+  - first:
+      213: 947664715877043819
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_3
+  - first:
+      213: 5540120325976749728
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_4
+  - first:
+      213: 1521382105596137658
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_5
+  - first:
+      213: 6827356120195698195
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_6
+  - first:
+      213: 3650450639650218445
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_7
+  - first:
+      213: -4676309306687721016
+    second: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 143
+        width: 146
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc78a1b95cc04350800000000000000
+      internalID: 5999019389262265525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 215
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee9a0355c6b4fa30800000000000000
+      internalID: 4248221307135237861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 215
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad910c993097f6210800000000000000
+      internalID: 1328413471468952026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 215
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ec504c908c62d00800000000000000
+      internalID: 947664715877043819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 215
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6f3ca651672ec40800000000000000
+      internalID: 5540120325976749728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 215
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab091b3e6f80d1510800000000000000
+      internalID: 1521382105596137658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 215
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e8a5be734afbe50800000000000000
+      internalID: 6827356120195698195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 227
+        width: 146
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1e27e048109a230800000000000000
+      internalID: 3650450639650218445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health-minecraft-pixel-art-video-game-health-bar-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 143
+        width: 455
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1760336796a1fb0800000000000000
+      internalID: -4676309306687721016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_0: 5999019389262265525
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_1: 4248221307135237861
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_2: 1328413471468952026
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_3: 947664715877043819
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_4: 5540120325976749728
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_5: 1521382105596137658
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_6: 6827356120195698195
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_7: 3650450639650218445
+      health-minecraft-pixel-art-video-game-health-bar-removebg-preview_8: -4676309306687721016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
